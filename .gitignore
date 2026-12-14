@@ -1,0 +1,17 @@
+# macOS na exFAT tworzy te smieci przy kazdym zapisie
+._*
+.DS_Store
+.Spotlight-V100
+.Trashes
+
+# srodowiska i wagi modeli — do odtworzenia, nie do repozytorium
+*.venv/
+__pycache__/
+*.pyc
+params/
+*.npz
+*.tar.gz
+
+# surowe wyjscia biegow (setki MB); do repo ida tylko liczby i notatki
+wyn_*/
+BindCraft/
